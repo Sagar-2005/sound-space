@@ -1,0 +1,19 @@
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# jupyter
+.ipynb_checkpoints/
+
+# raw datasets and archives
+data/raw/
+*.zip
+
+# temporary files
+*.log
+.DS_Store
+
+# secrets
+.env
